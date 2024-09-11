@@ -3,5 +3,5 @@
 
 
 
-![JS]("C:\Users\nayra\Downloads\Javascript-by-SoyHorizonte.jpg")
+![js](https://soyhorizonte.com/wp-content/uploads/2020/10/Javascript-by-SoyHorizonte.jpg)
 

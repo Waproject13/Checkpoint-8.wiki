@@ -14,7 +14,7 @@
 
 [5.- ¿Qué hace el operador de extensión en JS?](https://github.com/Waproject13/Checkpoint-8/wiki/Operador-de-extensi%C3%B3n/_edit)
 [¿Qué es la programación orientada a objetos?](https://github.com/Waproject13/Checkpoint-8/wiki/Programaci%C3%B3n-orientada-a-objetos)
-* 7.-¿Qué es una promesa en JS?
+[Promesa en JS](https://github.com/Waproject13/Checkpoint-8/wiki/Promesa-en-JS)
 * 8.-¿Qué hacen async y await por nosotros?
 
 

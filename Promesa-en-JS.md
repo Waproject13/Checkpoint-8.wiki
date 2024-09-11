@@ -25,13 +25,17 @@ Una promesa puede estar en los siguientes tres estados:
 
 **- Pendiente (pending):** Es el estado inicial al crear una promesa.
 
-**- Resuelta con éxito (fulfilled):** Estará resuelta en el momento que llamemos a resolve y, a continuación, se ejecutará la función que pasamos al método .then. Debemos de tener en cuenta que, una vez resuelta, no podremos modificar el valor de la promesa, aunque sí podríamos correr la misma instrucción para obtener un valor distinto y hacerlo las veces que deseemos.
+**- Resuelta con éxito (fulfilled):** Estará resuelta en el momento que llamemos a resolve y, a continuación, se ejecutará la función que pasamos al
+ 
+método `.then.` Debemos de tener en cuenta que, una vez resuelta, no podremos modificar el valor de la promesa, aunque sí podríamos correr la misma
+ instrucción para obtener un valor distinto y hacerlo las veces que deseemos.
 
-**-Rechazada (rejected):** También puede ocurrir que se complete pero sea rechazada por un error, pasando a continuación a ejecutar la función que pasamos a .catch.
+**-Rechazada (rejected):** También puede ocurrir que se complete pero sea rechazada por un error, pasando a continuación a ejecutar la función que pasamos a `.catch.`
 
 ### Ejemplo Sencillo de Promesa
 
 Supongamos que queremos simular una operación que tarda un segundo en completarse, como la obtención de datos de un servidor. Utilizaremos una promesa para manejar esta operación asincrónica.
+
 ```javascript
 // Crear una promesa
 const obtenerDatos = new Promise((resolve, reject) => {
@@ -73,6 +77,6 @@ obtenerDatos
 
 -` .then((resultado) => { ... })`: Se ejecuta si la promesa se resuelve exitosamente.
 
-- `.catch((error) => { ... })`: Se ejecuta si la promesa es rechazada.
+-` .catch((error) => { ... })`: Se ejecuta si la promesa es rechazada.
 
 Las promesas facilitan el manejo de operaciones asincrónicas y permiten encadenar múltiples operaciones, mejorando la legibilidad y el manejo de errores en el código.

@@ -65,7 +65,7 @@ Veamos que es lo que ocurre a la hora de ejecutar este código:
 7.	Volvemos al punto 2) donde comprobamos de nuevo la condición del bucle.
 8.	Repetimos hasta que la condición sea `falsa`. Entonces, salimos del bucle y continuamos el programa.
 
-**c)	Bucle do…while:**Existe una variación del bucle while denominado bucle do while. La diferencia fundamental, a parte de variar un poco la sintaxis, es que este tipo de bucle siempre se ejecuta una vez, al contrario que el bucle while que en algún caso podría no ejecutarse nunca.
+**c)	Bucle do...while :** Existe una variación del bucle while denominado bucle do while. La diferencia fundamental, a parte de variar un poco la sintaxis, es que este tipo de bucle siempre se ejecuta una vez, al contrario que el bucle while que en algún caso podría no ejecutarse nunca.
 ```javascript
 **Sintaxis:**
  do {

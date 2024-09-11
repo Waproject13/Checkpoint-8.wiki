@@ -12,7 +12,7 @@
 
 [4.-¿Qué es la deconstrucción de variables?](https://github.com/Waproject13/Checkpoint-8/wiki/Desestructuraci%C3%B3n-de-Arreglos-y-Objetos-en-JavaScript)
 
-* 5.-¿Qué hace el operador de extensión en JS?
+[5.- ¿Qué hace el operador de extensión en JS?](https://github.com/Waproject13/Checkpoint-8/wiki/Operador-de-extensi%C3%B3n/_edit)
 * 6.-¿Qué es la programación orientada a objetos?
 * 7.-¿Qué es una promesa en JS?
 * 8.-¿Qué hacen async y await por nosotros?
